@@ -1,4 +1,4 @@
-# ArgusOS UEFI Study Kernel v0.22
+# UEFI Study Kernel v0.22
 
 A deliberately small x86-64 UEFI bare-metal study kernel.
 
